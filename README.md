@@ -1,24 +1,28 @@
-# GitHub Pages yükleme paketi (Tile Match – Block Puzzle)
+# Tile Match – Block Puzzle — GitHub Pages sitesi
 
-Bu klasördeki dosyalar GitHub deponuza yüklenecek hazır sitedir:
+Bu klasör GitHub deposuna (`hesabilisim/tilematch`) yüklenen sitedir:
 
 ```
 <depo kökü>/
-├── app-ads.txt              ← (opsiyonel) AdMob app-ads.txt — kök alan adında yayınlanmalı
-└── oyun/                    ← site klasörü ("oyun" dizini)
-    ├── index.html           ← Hakkında / oyun tanıtım sayfası (İngilizce) + indirme & gizlilik bağlantıları
-    ├── privacy.html         ← Gizlilik Politikası (İngilizce — birincil)
-    ├── gizlilik-politikasi.html ← Gizlilik Politikası (Türkçe)
-    └── gorseller/           ← ikon, feature graphic, 3 ekran görüntüsü
+├── index.html                   → tile-match/ klasörüne yönlendirme
+├── app-ads.txt                  → AdMob yedek kopyası (asıl kopya: https://hesabilisim.github.io/app-ads.txt)
+└── tile-match/                  → OYUN ADI KLASÖRÜ (site burada)
+    ├── index.html               → Hakkında (oyunun tasarımıyla: mor kristal + altın)
+    ├── privacy.html             → Gizlilik Politikası (EN)
+    ├── gizlilik-politikasi.html → Gizlilik Politikası (TR)
+    ├── terms.html               → Kullanım Şartları (EN)
+    ├── kullanim-sartlari.html   → Kullanım Şartları (TR)
+    ├── licenses.html            → Lisanslar / üçüncü taraf bildirimleri
+    ├── style.css                → ortak stil
+    └── fonts/                   → Luckiest Guy + Fredoka (SIL OFL 1.1)
 ```
 
-- E-posta: **hesabilisim@gmail.com** (gizlilik sayfaları ve iletişim bağlantıları bu adrese ayarlandı).
-- Dil: Sayfa ve gizlilik politikası **İngilizce birincil** (global yayın); Türkçe sürüm ikincil bağlantı olarak durur.
-- GitHub Pages açıldıktan sonra adresler:
-  - Oyun sayfası: `https://<kullaniciadi>.github.io/<depo>/oyun/`
-  - Gizlilik Politikası (Play Console'a yazılacak URL): `https://<kullaniciadi>.github.io/<depo>/oyun/privacy.html`
-  - Türkçe: `https://<kullaniciadi>.github.io/<depo>/oyun/gizlilik-politikasi.html`
-- Play Console → Store listing → **Privacy policy URL** alanına İngilizce `privacy.html` adresini yaz.
-- `app-ads.txt`: `github.io` alt dizinlerinde app-ads.txt kök alan adında aranır; bu yüzden app-ads.txt'yi
-  `https://<kullaniciadi>.github.io/app-ads.txt` (kullanıcı sitesi deposu `<kullaniciadi>.github.io`) veya kendi alan adınızın
-  kökünde yayınlamanız gerekir. Play mağaza kaydındaki "Website" alanı ile aynı alan adını kullanın.
+- Yayın adresleri:
+  - Site / Hakkında: **https://hesabilisim.github.io/tilematch/tile-match/**
+  - Gizlilik Politikası (Play Console'a yazılacak): **https://hesabilisim.github.io/tilematch/tile-match/privacy.html**
+  - Türkçe Gizlilik: **https://hesabilisim.github.io/tilematch/tile-match/gizlilik-politikasi.html**
+  - Kullanım Şartları: **https://hesabilisim.github.io/tilematch/tile-match/terms.html** · **https://hesabilisim.github.io/tilematch/tile-match/kullanim-sartlari.html**
+  - Lisanslar: **https://hesabilisim.github.io/tilematch/tile-match/licenses.html**
+  - app-ads.txt (kök alan adı): **https://hesabilisim.github.io/app-ads.txt**
+- Kaynak: `playstore/araclar/site_hazirla.py` (gizlilik sayfaları `playstore/privacy_policy.html` ve
+  `playstore/gizlilik_politikasi.html` dosyalarından üretilir).
