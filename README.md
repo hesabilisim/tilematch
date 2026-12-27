@@ -1,4 +1,4 @@
-# GitHub Pages yükleme paketi (Tiles Match – Block Puzzle)
+# GitHub Pages yükleme paketi (Tile Match – Block Puzzle)
 
 Bu klasördeki dosyalar GitHub deponuza yüklenecek hazır sitedir:
 
